@@ -3,17 +3,17 @@
 use Illuminate\Support\Facades\Route;
 
 Route::get('/dashboard', function () {
-    return view('dashboard');
+    return view('admin.dashboard');
 });
 
 Route::get('/form', function () {
-    return view('form');
+    return view('admin.form');
 });
 
 Route::get('/table', function () {
-    return view('table');
+    return view('admin.table');
 });
 
 Route::get('/new', function () {
-    return view('new');
+    return view('admin.new');
 });
